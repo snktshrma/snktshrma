@@ -1,3 +1,4 @@
+
 <h2 align="center">
   Hey!
 </h2>
@@ -6,24 +7,24 @@
 <p align="center">
   <a href="https://github.com/snktshrma?tab=repositories&sort=stargazers">
     <img
-      alt="total stars"
+      alt="Total Stars"
       title="Total stars on GitHub"
-      src="https://custom-icon-badges.demolab.com/badge/dynamic/json?logo=star&color=55960c&labelColor=488207&label=Stars&style=for-the-badge&query=%24.stars&url=https://api.github-star-counter.workers.dev/user/snktshrma&cacheSeconds=3600"
+      src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github-star-counter.workers.dev%2Fuser%2Fsnktshrma&query=%24.stars&label=Stars&color=55960c&labelColor=488207&style=for-the-badge&logo=github"
     />
   </a>
 
   <a href="https://github.com/snktshrma?tab=repositories">
     <img
-      alt="total forks"
+      alt="Total Forks"
       title="Total forks on GitHub"
-      src="https://custom-icon-badges.demolab.com/badge/dynamic/json?logo=repo-forked&color=blue&labelColor=1F6FEB&label=Forks&style=for-the-badge&query=%24.forks&url=https://api.github-star-counter.workers.dev/user/snktshrma&cacheSeconds=3600"
+      src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github-star-counter.workers.dev%2Fuser%2Fsnktshrma&query=%24.forks&label=Forks&color=blue&labelColor=1F6FEB&style=for-the-badge&logo=github&cacheSeconds=300&v=2"
     />
   </a>
 
   <a href="https://github.com/snktshrma?tab=followers">
     <img
-      alt="followers"
-      title="Follow me on Github"
+      alt="Followers"
+      title="Follow me on GitHub"
       src="https://img.shields.io/github/followers/snktshrma?color=236ad3&label=Follow&style=for-the-badge&logo=github"
     />
   </a>
@@ -33,6 +34,7 @@
 
 <p>
   <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
   <img alt="Python" src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" />
   <img alt="ROS" src="https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white" />
   <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-F38020?style=for-the-badge&logo=pytorch&logoColor=black" />
@@ -48,7 +50,13 @@
 
 <h1><b>Git Activity</b></h1>
 
-![github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=snktshrma&bg_color=0D1117&color=38D252&point=FEFEFE&line=FF0000&hide_title=true)
+<p align="center">
+  <img
+    width="100%"
+    alt="GitHub Activity Graph"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=snktshrma&bg_color=0D1117&color=38D252&point=FEFEFE&line=FF0000&hide_title=true"
+  />
+</p>
 
 <hr>
 
