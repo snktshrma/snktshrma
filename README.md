@@ -9,7 +9,7 @@
     <img
       alt="Total Stars"
       title="Total stars on GitHub"
-      src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github-star-counter.workers.dev%2Fuser%2Fsnktshrma&query=%24.stars&label=Stars&color=55960c&labelColor=488207&style=for-the-badge&logo=github"
+      src="https://img.shields.io/github/stars/snktshrma?affiliations=OWNER&label=Stars&color=55960c&labelColor=488207&style=for-the-badge&logo=github"
     />
   </a>
 
